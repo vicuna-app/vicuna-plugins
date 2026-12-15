@@ -223,6 +223,26 @@
       "downloads": 39,
       "updatedAt": "2026-11-29T02:33:43Z",
       "addedAt": "2026-11-29"
+    },
+    {
+      "id": "remotion",
+      "name": "Remotion Studio",
+      "description": "Code-first video editing: agents create Remotion projects, edit scenes as code, run a live studio you scrub and tweak in the Browser tab, grab frames and export MP4. The studio outlives sessions and new sessions get the workflow automatically. Needs Node.js 20+ and git.",
+      "author": "anslwy",
+      "source": "vicuna-app/vicuna-plugin-remotion",
+      "kinds": [
+        "mcp"
+      ],
+      "icon": "https://raw.githubusercontent.com/vicuna-app/vicuna-plugin-remotion/main/remotion.svg",
+      "screenshot": "https://raw.githubusercontent.com/vicuna-app/vicuna-plugins/main/screenshots/remotion.jpg",
+      "tags": [
+        "mcp",
+        "video",
+        "remotion",
+        "studio"
+      ],
+      "minVicuna": "0.1.0",
+      "addedAt": "2026-12-15"
     }
   ]
 }
