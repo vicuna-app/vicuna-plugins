@@ -103,7 +103,7 @@
     {
       "id": "cyberpunk2077",
       "name": "Cyberpunk 2077",
-      "description": "Night City Kiroshi HUD dark themes inspired by Cyberpunk 2077 \u2014 deep crimson-obsidian panels, coral-red frames, and electric cyan highlights.",
+      "description": "Night City Kiroshi HUD dark themes inspired by Cyberpunk 2077 — deep crimson-obsidian panels, coral-red frames, and electric cyan highlights.",
       "author": "anslwy",
       "source": "vicuna-app/vicuna-theme-cyberpunk2077",
       "kinds": [
@@ -223,6 +223,25 @@
       "downloads": 39,
       "updatedAt": "2026-11-29T02:33:43Z",
       "addedAt": "2026-11-29"
+    },
+    {
+      "id": "computer",
+      "name": "Computer",
+      "description": "Named Linux computers (virtual screens) your Work agent can open GUI apps on, click, type and screenshot. Each computer keeps its own home folder across sessions. Xvfb bundled; Linux only.",
+      "author": "anslwy",
+      "source": "vicuna-app/vicuna-plugin-computer",
+      "kinds": [
+        "mcp"
+      ],
+      "icon": "https://raw.githubusercontent.com/vicuna-app/vicuna-plugin-computer/main/computer.svg",
+      "tags": [
+        "mcp",
+        "computer-use",
+        "linux",
+        "gui",
+        "testing"
+      ],
+      "minVicuna": "0.1.2"
     }
   ]
 }
