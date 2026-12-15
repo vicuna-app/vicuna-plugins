@@ -227,7 +227,7 @@
     {
       "id": "remotion",
       "name": "Remotion Studio",
-      "description": "Code-first video editing: agents create Remotion projects, edit scenes as code, run a live studio you scrub and tweak in the Browser tab, grab frames and export MP4. The studio outlives sessions and new sessions get the workflow automatically. Needs Node.js 20+ and git.",
+      "description": "Code-first video editing: agents create Remotion projects, edit scenes as code, run a live studio you scrub and tweak in the Browser tab, grab frames and export MP4. The studio outlives sessions and new sessions get the workflow automatically. Bundled: no Node.js needed.",
       "author": "anslwy",
       "source": "vicuna-app/vicuna-plugin-remotion",
       "kinds": [
@@ -241,7 +241,7 @@
         "remotion",
         "studio"
       ],
-      "minVicuna": "0.1.0",
+      "minVicuna": "0.1.3",
       "addedAt": "2026-12-15"
     }
   ]
