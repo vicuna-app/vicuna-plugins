@@ -8,6 +8,7 @@ ID = re.compile(r"^[a-z0-9][a-z0-9-]{0,63}$")
 REPO = re.compile(r"^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$")
 IMG = re.compile(r"^https://(raw\.githubusercontent\.com|github\.com)/[^\s\"'<>\\]+$")
 KINDS = {"theme", "panel", "harness", "bridge", "mcp"}
+PLATFORMS = {"linux", "macos", "windows"}
 INDEX_DATE = re.compile(r"[0-9]{4}-[0-9]{2}-[0-9]{2}(?:T[0-9]{2}:[0-9]{2}:[0-9]{2}Z)?")
 # harness rules mirror src-tauri/src/plugin_harness.rs
 CMD = re.compile(r"^[A-Za-z0-9_+][A-Za-z0-9._+-]{0,63}$")
@@ -99,6 +100,12 @@ def main():
         tags = p.get("tags", [])
         if not isinstance(tags, list) or len(tags) > 8 or not all(isinstance(t, str) and 0 < len(t) <= 24 for t in tags):
             err(f"{where}: tags must be up to 8 strings of 1-24 characters")
+        plats = p.get("platforms")
+        if plats is not None and (
+            not isinstance(plats, list) or not 0 < len(plats) <= 3
+            or not set(plats) <= PLATFORMS or len(set(plats)) != len(plats)
+        ):
+            err(f"{where}: platforms must be up to 3 distinct values from {sorted(PLATFORMS)}")
         mv = p.get("minVicuna")
         if mv is not None and not (isinstance(mv, str) and re.match(r"^\d+\.\d+\.\d+$", mv)):
             err(f"{where}: minVicuna must look like 0.0.45")
