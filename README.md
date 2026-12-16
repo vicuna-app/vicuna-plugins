@@ -38,6 +38,7 @@ repo, so everything listed here can be installed with one click.
    | `icon`, `screenshot` | optional; https on `raw.githubusercontent.com` or `github.com` only (screenshots can live in this repo's `screenshots/`) |
    | `tags` | optional; up to 8 short strings |
    | `minVicuna` | optional; oldest Vicuna version the plugin works with |
+   | `platforms` | optional; up to 3 distinct of `linux`, `macos`, `windows`. Omit for "runs everywhere". Explore hides the entry on other operating systems |
 
 3. CI (`scripts/validate.py`) checks the entry and fetches your manifest.
    Run it locally with `python3 scripts/validate.py`.

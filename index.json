@@ -16,7 +16,7 @@
         "notes",
         "productivity"
       ],
-      "downloads": 74,
+      "downloads": 81,
       "updatedAt": "2026-11-20T21:54:32Z",
       "addedAt": "2026-11-21"
     },
@@ -36,7 +36,7 @@
         "light",
         "teal"
       ],
-      "downloads": 53,
+      "downloads": 60,
       "updatedAt": "2026-11-20T10:09:19Z",
       "addedAt": "2026-11-21"
     },
@@ -56,7 +56,7 @@
         "acp"
       ],
       "minVicuna": "0.0.47",
-      "downloads": 56,
+      "downloads": 63,
       "updatedAt": "2026-11-23T14:01:50Z",
       "addedAt": "2026-11-21"
     },
@@ -76,7 +76,7 @@
         "chat"
       ],
       "minVicuna": "0.0.53",
-      "downloads": 73,
+      "downloads": 80,
       "updatedAt": "2026-11-28T15:06:23Z",
       "addedAt": "2026-11-21"
     },
@@ -96,7 +96,7 @@
         "chat"
       ],
       "minVicuna": "0.0.69",
-      "downloads": 73,
+      "downloads": 80,
       "updatedAt": "2026-11-29T03:54:18Z",
       "addedAt": "2026-11-27"
     },
@@ -157,7 +157,7 @@
         "openai"
       ],
       "minVicuna": "0.1.2",
-      "downloads": 91,
+      "downloads": 98,
       "updatedAt": "2026-12-09T02:26:45Z",
       "addedAt": "2026-11-28"
     },
@@ -178,7 +178,7 @@
         "context7"
       ],
       "minVicuna": "0.1.0",
-      "downloads": 27,
+      "downloads": 34,
       "updatedAt": "2026-11-28T20:04:00Z",
       "addedAt": "2026-11-28"
     },
@@ -198,7 +198,7 @@
         "timer",
         "productivity"
       ],
-      "downloads": 26,
+      "downloads": 33,
       "updatedAt": "2026-11-28T20:45:58Z",
       "addedAt": "2026-11-28"
     },
@@ -220,18 +220,41 @@
         "mermaid"
       ],
       "minVicuna": "0.1.3",
-      "downloads": 39,
+      "downloads": 46,
       "updatedAt": "2026-11-29T02:33:43Z",
       "addedAt": "2026-11-29"
     },
     {
+      "id": "remotion",
+      "name": "Remotion Studio",
+      "description": "Code-first video editing: agents create Remotion projects, edit scenes as code, run a live studio you scrub and tweak in the Browser tab, grab frames and export MP4. The studio outlives sessions and new sessions get the workflow automatically. Needs Node.js 20+ and git.",
+      "author": "anslwy",
+      "source": "vicuna-app/vicuna-plugin-remotion",
+      "kinds": [
+        "mcp"
+      ],
+      "icon": "https://raw.githubusercontent.com/vicuna-app/vicuna-plugin-remotion/main/remotion.svg",
+      "screenshot": "https://raw.githubusercontent.com/vicuna-app/vicuna-plugins/main/screenshots/remotion.jpg",
+      "tags": [
+        "mcp",
+        "video",
+        "remotion",
+        "studio"
+      ],
+      "minVicuna": "0.1.0",
+      "addedAt": "2026-12-15",
+      "downloads": 27,
+      "updatedAt": "2026-12-16T03:39:54Z"
+    },
+    {
       "id": "computer",
       "name": "Computer",
-      "description": "Named Linux computers (virtual screens) your Work agent can open GUI apps on, click, type and screenshot. Each computer keeps its own home folder across sessions. Xvfb bundled; Linux only.",
+      "description": "Named virtual Linux screens your Work agent can open apps on, click, type into and screenshot, with a live view in the side panel and a button that opens the same screen in your browser (noVNC over your tailnet) when a page needs a real mouse.",
       "author": "anslwy",
       "source": "vicuna-app/vicuna-plugin-computer",
       "kinds": [
-        "mcp"
+        "mcp",
+        "panel"
       ],
       "icon": "https://raw.githubusercontent.com/vicuna-app/vicuna-plugin-computer/main/computer.svg",
       "tags": [
@@ -239,9 +262,13 @@
         "computer-use",
         "linux",
         "gui",
-        "testing"
+        "vnc",
+        "tailscale"
       ],
-      "minVicuna": "0.1.2"
+      "minVicuna": "0.1.2",
+      "platforms": [
+        "linux"
+      ]
     }
   ]
 }
