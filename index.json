@@ -231,7 +231,8 @@
       "author": "anslwy",
       "source": "vicuna-app/vicuna-plugin-remotion",
       "kinds": [
-        "mcp"
+        "mcp",
+        "panel"
       ],
       "icon": "https://raw.githubusercontent.com/vicuna-app/vicuna-plugin-remotion/main/remotion.svg",
       "screenshot": "https://raw.githubusercontent.com/vicuna-app/vicuna-plugins/main/screenshots/remotion.jpg",
@@ -272,6 +273,24 @@
       "downloads": 46,
       "updatedAt": "2026-12-16T23:00:39Z",
       "addedAt": "2026-12-16"
+    },
+    {
+      "id": "unity-mcp",
+      "name": "Unity MCP",
+      "description": "Inspect scenes, edit scripts and run tests in the Unity Editor from Work mode. Requires Coplay's MCP for Unity running locally on port 8080.",
+      "author": "vicuna-app",
+      "source": "vicuna-app/vicuna-plugin-unity-mcp",
+      "kinds": [
+        "mcp"
+      ],
+      "icon": "https://raw.githubusercontent.com/vicuna-app/vicuna-plugin-unity-mcp/main/unity-mcp.svg",
+      "tags": [
+        "mcp",
+        "unity",
+        "editor",
+        "gamedev"
+      ],
+      "minVicuna": "0.1.2"
     }
   ]
 }
