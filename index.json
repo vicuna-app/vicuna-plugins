@@ -231,7 +231,8 @@
       "author": "anslwy",
       "source": "vicuna-app/vicuna-plugin-remotion",
       "kinds": [
-        "mcp"
+        "mcp",
+        "panel"
       ],
       "icon": "https://raw.githubusercontent.com/vicuna-app/vicuna-plugin-remotion/main/remotion.svg",
       "screenshot": "https://raw.githubusercontent.com/vicuna-app/vicuna-plugins/main/screenshots/remotion.jpg",
