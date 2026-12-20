@@ -16,7 +16,7 @@
         "notes",
         "productivity"
       ],
-      "downloads": 84,
+      "downloads": 87,
       "updatedAt": "2026-11-20T21:54:32Z",
       "addedAt": "2026-11-21"
     },
@@ -36,7 +36,7 @@
         "light",
         "teal"
       ],
-      "downloads": 63,
+      "downloads": 66,
       "updatedAt": "2026-11-20T10:09:19Z",
       "addedAt": "2026-11-21"
     },
@@ -56,7 +56,7 @@
         "acp"
       ],
       "minVicuna": "0.0.47",
-      "downloads": 76,
+      "downloads": 79,
       "updatedAt": "2026-12-17T03:28:54Z",
       "addedAt": "2026-11-21"
     },
@@ -76,7 +76,7 @@
         "chat"
       ],
       "minVicuna": "0.0.53",
-      "downloads": 83,
+      "downloads": 86,
       "updatedAt": "2026-11-28T15:06:23Z",
       "addedAt": "2026-11-21"
     },
@@ -96,7 +96,7 @@
         "chat"
       ],
       "minVicuna": "0.0.69",
-      "downloads": 83,
+      "downloads": 86,
       "updatedAt": "2026-11-29T03:54:18Z",
       "addedAt": "2026-11-27"
     },
@@ -157,7 +157,7 @@
         "openai"
       ],
       "minVicuna": "0.1.2",
-      "downloads": 107,
+      "downloads": 110,
       "updatedAt": "2026-12-09T02:26:45Z",
       "addedAt": "2026-11-28"
     },
@@ -178,7 +178,7 @@
         "context7"
       ],
       "minVicuna": "0.1.0",
-      "downloads": 37,
+      "downloads": 40,
       "updatedAt": "2026-11-28T20:04:00Z",
       "addedAt": "2026-11-28"
     },
@@ -198,8 +198,8 @@
         "timer",
         "productivity"
       ],
-      "downloads": 39,
-      "updatedAt": "2026-11-28T20:45:58Z",
+      "downloads": 49,
+      "updatedAt": "2026-12-20T04:57:38Z",
       "addedAt": "2026-11-28"
     },
     {
@@ -220,7 +220,7 @@
         "mermaid"
       ],
       "minVicuna": "0.1.3",
-      "downloads": 49,
+      "downloads": 55,
       "updatedAt": "2026-11-29T02:33:43Z",
       "addedAt": "2026-11-29"
     },
@@ -244,8 +244,8 @@
       ],
       "minVicuna": "0.1.0",
       "addedAt": "2026-12-15",
-      "downloads": 59,
-      "updatedAt": "2026-12-17T00:26:37Z"
+      "downloads": 89,
+      "updatedAt": "2026-12-19T15:23:05Z"
     },
     {
       "id": "computer",
@@ -270,7 +270,7 @@
       "platforms": [
         "linux"
       ],
-      "downloads": 46,
+      "downloads": 49,
       "updatedAt": "2026-12-16T23:00:39Z",
       "addedAt": "2026-12-16"
     },
@@ -290,7 +290,9 @@
         "editor",
         "gamedev"
       ],
-      "minVicuna": "0.1.2"
+      "minVicuna": "0.1.2",
+      "updatedAt": "2026-12-19T22:37:23Z",
+      "addedAt": "2026-12-19"
     }
   ]
 }
